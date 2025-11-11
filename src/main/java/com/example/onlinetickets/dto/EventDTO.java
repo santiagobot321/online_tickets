@@ -11,5 +11,4 @@ public class EventDTO {
     private String name;
     private LocalDate date;
     private Long venueId;
-
 }
